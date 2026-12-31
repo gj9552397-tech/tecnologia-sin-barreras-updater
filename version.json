@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "app_id": "editor-videos-accesible",
+  "app_name": "Editor de Videos Accesible",
+  "version": "0.0.0",
+  "version_code": 0,
+  "minimum_supported_version": "0.0.0",
+  "release_notes": "Configuración inicial. Todavía no hay una versión Android publicada.",
+  "apk_url": null,
+  "published": false
+}
